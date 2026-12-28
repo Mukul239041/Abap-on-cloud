@@ -1,0 +1,29 @@
+managed implementation in class zbp_sac_i_bill_header unique;
+strict ( 2 );
+
+define behavior for ZSAC_I_BILL_HEADER
+persistent table zsac_bill_header
+lock master
+authorization master ( instance )
+{
+  create;
+  update;
+  delete;
+  field ( readonly:update, mandatory : create ) BillId;
+
+  mapping for zsac_bill_header
+    {
+      BillId     = bill_id;
+      BillType   = bill_type;
+      BillDate   = bill_date;
+      CustomerId = customer_id;
+      NetAmount  = net_amount;
+      Currency   = currency;
+      SalesOrg   = sales_org;
+      CreatedBy = created_by;
+      CreateDat = created_at;
+      LastChangedBy = last_changed_by;
+      LastChangedAt = last_changed_at;
+      LocalLastChangedAt = local_last_changed_at;
+    }
+}

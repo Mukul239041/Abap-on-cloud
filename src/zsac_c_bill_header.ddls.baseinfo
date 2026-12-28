@@ -1,0 +1,7 @@
+{
+  "BASEINFO": {
+    "FROM": [
+      "ZSAC_I_BILL_HEADER"
+    ]
+  }
+}

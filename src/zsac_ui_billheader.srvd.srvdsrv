@@ -1,0 +1,4 @@
+@EndUserText.label: 'Service Definition For Bill Header'
+define service ZSAC_UI_BillHeader {
+  expose ZSAC_C_BILL_HEADER as BillingDocumentHeader;
+}
